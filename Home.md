@@ -7,4 +7,4 @@ Good code review comments:
 Good naming conventions, but it would be better to use this naming conventions because .... provide a link to reputable source .... i have also learned from personal experience that this naming convention is better ....
 
 Bad code review comment:
-Why is this name this way?
+Why is this named this way?
